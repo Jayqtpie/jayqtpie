@@ -1,14 +1,7 @@
 {
  "login": "Jayqtpie",
- "total": 1866,
+ "total": 1878,
  "days": [
-  {"date": "2025-11-23", "count": 0, "level": 0},
-  {"date": "2025-11-24", "count": 0, "level": 0},
-  {"date": "2025-11-25", "count": 0, "level": 0},
-  {"date": "2025-11-26", "count": 0, "level": 0},
-  {"date": "2025-11-27", "count": 0, "level": 0},
-  {"date": "2025-11-28", "count": 0, "level": 0},
-  {"date": "2025-11-29", "count": 0, "level": 0},
   {"date": "2025-11-30", "count": 0, "level": 0},
   {"date": "2025-12-01", "count": 0, "level": 0},
   {"date": "2025-12-02", "count": 0, "level": 0},
@@ -371,7 +364,8 @@
   {"date": "2026-11-24", "count": 41, "level": 3},
   {"date": "2026-11-25", "count": 55, "level": 3},
   {"date": "2026-11-26", "count": 33, "level": 2},
-  {"date": "2026-11-27", "count": 53, "level": 3},
-  {"date": "2026-11-28", "count": 20, "level": 1}
+  {"date": "2026-11-27", "count": 54, "level": 3},
+  {"date": "2026-11-28", "count": 31, "level": 2},
+  {"date": "2026-11-29", "count": 0, "level": 0}
  ]
 }
